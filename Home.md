@@ -41,3 +41,18 @@
   <li><strong>Integration with Google Maps or Apple Maps</strong>: Developing a feature within popular mapping apps like Google Maps or Apple Maps could significantly increase Shitter Co.'s user base and visibility. Visit <a href="https://www.google.com/maps">Google Maps' web page</a> and <a href="https://www.apple.com/maps">Apple Maps' web page</a> for more information.</li>
 </ul>
 
+
+<div style="border: 1px solid #ddd; padding: 10px;">
+    <img src="https://github.com/GabrielNevarez/Shitter-Co./assets/143052126/c7d96692-5ff0-4270-a318-70dd0bc5c534" alt="Gabriel Nevarez" style="float: left; margin-right: 10px; width: 150px; height: auto;">
+
+    <p><strong>Gabriel Nevarez</strong>, based in Fremont, CA, brings a wealth of expertise and diverse skills to the forefront as a leader in innovative tech solutions. His background, while rooted in electromechanical device manufacturing, extends far beyond with a strong emphasis on software development, algorithm design, and process automation. Gabriel's proficiency in programming languages like Python, C++, and VBA has been demonstrated through his ability to develop software that streamlines operations and enhances efficiency.</p>
+
+    <p>In the realm of hardware, Gabriel's experience with Raspberry Pi, Linux, and database management highlights his capability to innovate and manage complex technological projects. His approach to problem-solving is thorough and detail-oriented, as evidenced by his application of root cause analysis and adherence to quality standards, ensuring reliability and precision in every project.</p>
+
+    <p>Gabriel's leadership skills are equally notable. He has a proven track record of managing teams effectively, meeting tight deadlines, and delivering results. His academic background in Mathematics and Computer Science adds depth to his technical proficiency, equipping him with a solid foundation for tackling complex challenges in the tech industry.</p>
+
+    <p>In addition to his technical abilities, Gabriel is recognized for his exceptional teamwork, conflict resolution skills, and attention to detail. These qualities make him not just a technical expert, but a well-rounded leader who can navigate the multifaceted challenges of a startup environment like Shitter Co. His diverse skill set, combining technical acumen with strong leadership and problem-solving abilities, positions him as an invaluable asset to drive innovation, efficiency, and quality in any tech-oriented venture.</p>
+
+    <div style="clear: both;"></div>
+</div>
+
