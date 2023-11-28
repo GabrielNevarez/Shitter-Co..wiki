@@ -17,3 +17,14 @@
    > Shitter Co. plans to adopt a sustainable business model that includes partnerships with local businesses and authorities, offering premium features for users and advertising opportunities for partners, thus creating a profitable yet socially beneficial service.
 > 
    Shitter Co.'s long-term vision is not just to provide a functional review of restrooms but to transform how people interact with urban spaces, making the simple act of finding a restroom a seamless, stress-free part of everyday life. Our goal is to enhance the human experience in cities, making them more accessible, comfortable, and user-friendly for all.
+
+<h3>External Opportunities for Shitter Co.</h3>
+
+<h4>Co-Marketing Opportunities</h4>
+<ul>
+  <li><strong>Partnership with Urban Mobility Apps</strong>: Collaborating with companies like Uber or Lyft could provide excellent co-marketing opportunities. Shitter Co. could integrate with these apps to help users find restrooms during their rides, enhancing the overall user experience. Explore potential partnerships on <a href="https://www.uber.com">Uber's official website</a> and <a href="https://www.lyft.com">Lyft's official website</a>.</li>
+</ul>
+
+<h4>Funding Opportunities</h4>
+<ul>
+  <li><strong>Urban-X</strong>: Urban-X, a venture capital firm specializing in urban technology, could be a fitting investor for Shitter Co. They focus on startups that improve city living, making Shitter Co.'
