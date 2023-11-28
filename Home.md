@@ -15,5 +15,5 @@
    > Recognizing the unique challenges faced by women, Shitter Co. aims to provide features like indicators for restrooms with sanitary facilities and private spaces, ensuring safety and comfort.
 3. **How can we improve the human experience in a way that makes us profit?**
    > Shitter Co. plans to adopt a sustainable business model that includes partnerships with local businesses and authorities, offering premium features for users and advertising opportunities for partners, thus creating a profitable yet socially beneficial service.
-
+> 
    Shitter Co.'s long-term vision is not just to provide a functional review of restrooms but to transform how people interact with urban spaces, making the simple act of finding a restroom a seamless, stress-free part of everyday life. Our goal is to enhance the human experience in cities, making them more accessible, comfortable, and user-friendly for all.
