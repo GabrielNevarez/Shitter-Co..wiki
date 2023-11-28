@@ -42,13 +42,3 @@
 </ul>
 
 
-<div>
-    <img src="https://github.com/GabrielNevarez/Shitter-Co./assets/143052126/c7d96692-5ff0-4270-a318-70dd0bc5c534" alt="Gabriel Nevarez" width="150">
-    <p><strong>Gabriel Nevarez</strong>, based in Fremont, CA, brings a wealth of expertise and diverse skills as a leader in innovative tech solutions. His background, while rooted in electromechanical device manufacturing, extends far beyond with a strong emphasis on software development, algorithm design, and process automation. Gabriel's proficiency in programming languages like Python, C++, and VBA has been demonstrated through his ability to develop software that streamlines operations and enhances efficiency.</p>
-
-    <p>In the realm of hardware, Gabriel's experience with Raspberry Pi, Linux, and database management highlights his capability to innovate and manage complex technological projects. His approach to problem-solving is thorough and detail-oriented, as evidenced by his application of root cause analysis and adherence to quality standards, ensuring reliability and precision in every project.</p>
-
-    <p>Gabriel's leadership skills are equally notable. He has a proven track record of managing teams effectively, meeting tight deadlines, and delivering results. His academic background in Mathematics and Computer Science adds depth to his technical proficiency, equipping him with a solid foundation for tackling complex challenges in the tech industry.</p>
-
-    <p>In addition to his technical abilities, Gabriel is recognized for his exceptional teamwork, conflict resolution skills, and attention to detail. These qualities make him not just a technical expert, but a well-rounded leader who can navigate the multifaceted challenges of a startup environment like Shitter Co. His diverse skill set, combining technical acumen with strong leadership and problem-solving abilities, makes him an invaluable asset for driving innovation, efficiency, and quality in tech ventures.</p>
-</div>
