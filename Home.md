@@ -1,4 +1,4 @@
-### **Shitter Co**.: An innovative solution for a basic human need
+### **Shitter Co.**: An Innovative Solution for a Basic Human Need
 
 <img align="right" src="https://github.com/GabrielNevarez/Group5Repo/assets/143052126/aa6650cb-ec40-4ee0-b1c6-3bf27114d19d" width="300">
 
@@ -9,15 +9,11 @@ At the heart of Shitter Co.'s mission is the development of a functional and com
 Shitter Co. is driven by a set of core questions that guide its vision and strategic decisions:
 
 1. **Where can you go when time is of the essence and one wrong turn could mean an accident or prolonged discomfort?**
-> * To answer this, Shitter Co. focuses on real-time updates and accurate mapping to ensure users can find the nearest available restroom swiftly and efficiently.
-2.** What can we do to improve a woman's circumstance and comfort during their menstrual cycle?**
+   > To answer this, Shitter Co. focuses on real-time updates and accurate mapping to ensure users can find the nearest available restroom swiftly and efficiently.
 
-Recognizing the unique challenges faced by women, Shitter Co. aims to provide features like indicators for restrooms with sanitary facilities and private spaces, ensuring safety and comfort.
-How can we improve the human experience in a way that makes us profit?
+2. **What can we do to improve a woman's circumstance and comfort during their menstrual cycle?**
+   > Recognizing the unique challenges faced by women, Shitter Co. aims to provide features like indicators for restrooms with sanitary facilities and private spaces, ensuring safety and comfort.
 
 Shitter Co. plans to adopt a sustainable business model that includes partnerships with local businesses and authorities, offering premium features for users and advertising opportunities for partners, thus creating a profitable yet socially beneficial service.
+
 Shitter Co.'s long-term vision is not just to provide a functional review of restrooms but to transform how people interact with urban spaces, making the simple act of finding a restroom a seamless, stress-free part of everyday life. Our goal is to enhance the human experience in cities, making them more accessible, comfortable, and user-friendly for all.
-
-
-
-
