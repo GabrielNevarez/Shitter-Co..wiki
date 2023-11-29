@@ -1,6 +1,8 @@
-<img src="https://github.com/GabrielNevarez/Shitter-Co./assets/143052126/c1c179ba-27ce-449d-908e-c70a5f5cd216" alt="map" width="300">
+
 
 <h3>Shitter Co. Strategic Plan: Next 3-5 Years</h3>
+<img align="right" src="https://github.com/GabrielNevarez/Shitter-Co./assets/143052126/c1c179ba-27ce-449d-908e-c70a5f5cd216" alt="map" width="425">
+
 
 <p>Shitter Co. is dedicated to revolutionizing the way individuals find and use restrooms through a user-driven app. Our app enables users to report real-time restroom status and suggest new locations, fostering a community-centric approach.</p>
 
