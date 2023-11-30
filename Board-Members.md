@@ -1,6 +1,7 @@
 <img src="https://io.google/2022/speakers/9bdec0aa-db85-4757-ad06-40a7ca0768f9_500.webp" width="300" height="300" />
 
 Jen Fitzpatrick is an American engineer who was one of the first female engineers for Google. Her current position is the senior vice president for Google Core Systems & Experience. She has led software development for products and teams such as AdWords, Google News, Google Maps, Product search, etc. She holds the US design patent for the iconic graphical user interface of the Google search engine home page. The reason why we chose her is because of her experience in the leading of Google Maps. Considering her experience in that field, she can greatly benefit in developing and assuring that everything will work correctly.
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Chris_capossela.jpg/330px-Chris_capossela.jpg)
 
 Chris Cassopella was Microsoft’s Chief Marketing Officer and Executive Vice president of Consumer Business. His career previous to Chief Marketing Officer includes roles such as Bill Gates’ speech assistant and Corporate Vice President of the Consumer Channels. He also serves as Board Chair of the nonprofit Worldreader. The reason as to why we chose to have him on the team is due to the need of being able to get the app popularity. As a Chief Marketing Officer, he is well versed and experienced in the matter of marketing so having him on our team will greatly help us in getting the app users.
