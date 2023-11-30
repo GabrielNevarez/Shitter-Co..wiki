@@ -4,7 +4,7 @@ Jen Fitzpatrick is an American engineer who was one of the first female engineer
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Chris_capossela.jpg/330px-Chris_capossela.jpg)
 
-Chris Cassopella was Microsoft’s Chief Marketing Officer and Executive Vice president of Consumer Business. His career previous to Chief Marketing Officer includes roles such as Bill Gates’ speech assistant and Corporate Vice President of the Consumer Channels. He also serves as Board Chair of the nonprofit Worldreader. The reason as to why we chose to have him on the team is due to the need of being able to get the app popularity. As a Chief Marketing Officer, he is well versed and experienced in the matter of marketing so having him on our team will greatly help us in getting the app users.
+Chris Capossela was Microsoft’s Chief Marketing Officer and Executive Vice president of Consumer Business. His career previous to Chief Marketing Officer includes roles such as Bill Gates’ speech assistant and Corporate Vice President of the Consumer Channels. He also serves as Board Chair of the nonprofit Worldreader. The reason as to why we chose to have him on the team is due to the need of being able to get the app popularity. As a Chief Marketing Officer, he is well versed and experienced in the matter of marketing so having him on our team will greatly help us in getting the app users.
 
 <img src="https://www.blackentrepreneurprofile.com/fileadmin/_processed_/c/9/csm_dantley-davis-hi-res_62499189db.jpg" width="300" height="300" />
 
