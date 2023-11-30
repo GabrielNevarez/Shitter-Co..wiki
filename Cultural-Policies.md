@@ -9,8 +9,13 @@ The desired company culture we are looking for is one of collaboration. Competit
 **Summary**
 
 1.Innovation
+
 2.Facing adversities together
+
 3.Small company close together
+
 4.Learning through mistakes
+
 5.Supportive
+
 6.Lenient
